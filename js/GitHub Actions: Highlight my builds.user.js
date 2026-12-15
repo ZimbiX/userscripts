@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GitHub Actions: Highlight my builds
 // @namespace    http://tampermonkey.net/
-// @version      2026-01-03
+// @version      2026-12-15
 // @description  try to take over the world!
 // @author       You
 // @match        https://github.com/*
@@ -28,7 +28,14 @@
     }
 
     addCss(
-        `.Box-row:has(a[href="/${githubUsername}"]) {
+        `
+        /* For current UI (with full-width search box) */
+        section[data-telemetry-action="actions.runs.region"] li:has(a[href="/${githubUsername}"]) {
+          background-color: #fff0be;
+        }
+
+        /* For old UI (with mini search box) */
+        .Box-row:has(a[href="/${githubUsername}"]) {
           background-color: #fff0be;
 
           /* Fix top border of first build */
