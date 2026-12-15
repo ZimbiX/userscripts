@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GitHub Actions: Add links to filter by branch and actor
 // @namespace    http://tampermonkey.net/
-// @version      2026-01-03
+// @version      2026-12-15
 // @description  try to take over the world!
 // @author       You
 // @match        https://github.com/*
@@ -79,6 +79,7 @@
           margin-left: -3px;
           vertical-align: inherit;
           text-decoration: none;
+          font-family: JoyPixels;
         }
         .zimbix-actions-branch-filter-link:hover, .zimbix-actions-actor-filter-link:hover {
           filter: brightness(1.2);
